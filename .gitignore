@@ -1,0 +1,37 @@
+# Binarios de Go
+bin/
+dist/
+main.exe
+main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Archivos de compilación
+/pkg/
+
+# Archivos de prueba y cobertura
+*.test
+*.out
+coverage.txt
+
+# Dependencias
+vendor/
+
+# Archivos de módulos de Go
+go.work
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
